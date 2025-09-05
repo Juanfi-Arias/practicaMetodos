@@ -1,0 +1,8 @@
+C:\ProyectosC#\practicaMetodos\practicaMetodos\bin\Debug\practicaMetodos.exe.config
+C:\ProyectosC#\practicaMetodos\practicaMetodos\bin\Debug\practicaMetodos.exe
+C:\ProyectosC#\practicaMetodos\practicaMetodos\bin\Debug\practicaMetodos.pdb
+C:\ProyectosC#\practicaMetodos\practicaMetodos\obj\Debug\practicaMetodos.csproj.AssemblyReference.cache
+C:\ProyectosC#\practicaMetodos\practicaMetodos\obj\Debug\practicaMetodos.csproj.CoreCompileInputs.cache
+C:\ProyectosC#\practicaMetodos\practicaMetodos\obj\Debug\practicaMetodos.exe
+C:\ProyectosC#\practicaMetodos\practicaMetodos\obj\Debug\practicaMetodos.pdb
+C:\ProyectosC#\practicaMetodos\practicaMetodos\obj\Debug\practicaMetodos.exe.config
